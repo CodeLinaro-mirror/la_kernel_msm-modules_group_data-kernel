@@ -1,0 +1,17 @@
+core/*.o
+core/*.o.cmd
+core/*.o.d
+core/.rmnet_core.ko.cmd
+core/.rmnet_core.mod.cmd
+core/.rmnet_ctl.ko.cmd
+core/.rmnet_ctl.mod.cmd
+core/Module.symvers
+core/modules.order
+core/rmnet_core.ko
+core/rmnet_core.mod
+core/rmnet_core.mod.c
+core/rmnet_core.mod.o
+core/rmnet_ctl.ko
+core/rmnet_ctl.mod
+core/rmnet_ctl.mod.c
+core/rmnet_ctl.mod.o
